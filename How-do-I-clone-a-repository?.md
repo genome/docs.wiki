@@ -27,3 +27,7 @@
 		git config --replace-all push.default current
 
 This sets up your clone so you pull changes from [genome][] but will be push to your fork.
+
+[genome]: https://github.com/genome/
+[gms-core]: https://github.com/genome/gms-core
+[Using Pull Requests]: https://help.github.com/articles/using-pull-requests

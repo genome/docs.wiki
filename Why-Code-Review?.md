@@ -1,3 +1,5 @@
+[Wikipedia](https://en.wikipedia.org/wiki/Code_review) has a short introduction to code review with several references.
+
 From [What makes a good engineering culture?](http://www.theeffectiveengineer.com/blog/what-makes-a-good-engineering-culture):
 
 > Maintaining a high-quality code base increases the productivity of the entire engineering team. Cleaner code is easier to reason about, quicker to develop on, more amenable to changes, and less susceptible to bugs. A healthy code review process makes this possible.

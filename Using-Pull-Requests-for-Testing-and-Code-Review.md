@@ -8,7 +8,7 @@
 
 	![example of fork button](https://github-images.s3.amazonaws.com/help/bootcamp/Bootcamp-Fork.png)
 
-1. Clone the [genome][] organization repository using the clone URL.
+1. Clone the [genome][] organization repository (not your fork) using the clone URL.
 
 	![example of clone URL](https://github-images.s3.amazonaws.com/help/repository/remotes-url.png)
 	

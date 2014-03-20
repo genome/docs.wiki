@@ -11,3 +11,7 @@ You should read GitHub's [Using Pull Requests][] page for more detail but the ge
 1. You can change the ....
 
 ![example of the compare and review screen](https://www.dropbox.com/s/vo0lye6t6ho73ye/Screenshot%202014-03-20%2015.31.39.png)
+
+[genome]: https://github.com/genome/
+[gms-core]: https://github.com/genome/gms-core
+[Using Pull Requests]: https://help.github.com/articles/using-pull-requests

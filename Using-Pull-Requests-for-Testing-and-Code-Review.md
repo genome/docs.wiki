@@ -31,7 +31,7 @@ This sets up your clone so you pull changes from [genome][] but will be push to 
 
 # How do I make a pull request?
 
-You should read GitHub's [Using Pull Requests][] page to get familiar with the general process but you can initiate a pull request by doing the following.
+You should read GitHub's [Using Pull Requests][] page for more detail but the general process but you can initiate a pull request by doing the following.
 
 1. Select your fork's branch you want pulled into the [genome][] repository.
 

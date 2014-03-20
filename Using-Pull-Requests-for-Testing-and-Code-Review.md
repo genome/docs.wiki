@@ -39,7 +39,8 @@ It's important to emphasize that code review is not about stylistic preferences.
 1. Setup a remote pointing to your forked repository.  For example:
 
 		GITHUB_USERNAME=nnutter
-		git remote -f add $GITHUB_USERNAME https://github.com/$GITHUB_USERNAME/gms-core.git
+		REPO_NAME=gms-core
+		git remote add -f $GITHUB_USERNAME https://github.com/${GITHUB_USERNAME}/${REPO_NAME}.git
 		git config --replace-all remote.pushdefault $GITHUB_USERNAME
 		git config --replace-all push.default current
 

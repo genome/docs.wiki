@@ -24,7 +24,9 @@ It's important to emphasize that code review is not about stylistic preferences.
 
 	![example of fork button](https://github-images.s3.amazonaws.com/help/bootcamp/Bootcamp-Fork.png)
 
-1. Clone the [genome][] organization repository (not your fork) using the clone URL.
+1. Go back to the [genome][] organization repository (not your fork).
+
+1. Clone the repository in the [genome][] organization using its clone URL.
 
 	![example of clone URL](https://github-images.s3.amazonaws.com/help/repository/remotes-url.png)
 	

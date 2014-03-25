@@ -4,11 +4,9 @@ Remember that the goal of code review is multi-purpose: increase software mainta
 
 1. Are you able to understand the change as it is written?  If not, leave feedback professionally asking for clarification.  If you think another developer would have the same trouble perhaps a change to the code is necessary or maybe a comment is needed.
 
-1. Given your understanding of the code do you think it is reasonably tested?
+1. Given your understanding of the code do you think it is reasonably tested?  Do you think any important edge cases were missed?
 
 1. Does the change introduce duplicate code either within the change or, more broadly, across the system?
-
-1. Do you think any important edge cases were missed?
 
 1. Keep in mind your personal preferences and don't impose them on others.  At some point we can create an automated test to ensure consistent style across the team.  Until then local consistency is all that should be evaluated, e.g. tabs *or* spaces is fine but tabs *and* spaces is not.
 

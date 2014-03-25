@@ -6,7 +6,7 @@ Remember that the goal of code review is multi-purpose: increase software mainta
 
 1. Given your understanding of the code do you think it is reasonably tested?
 
-1. Does the change introduce duplicate code either within the change or possibly across the system?
+1. Does the change introduce duplicate code either within the change or, more broadly, across the system?
 
 1. Do you think any important edge cases were missed?
 

@@ -1,8 +1,8 @@
 **_Note: This is a draft, please provide feedback._**
 
-Remember that the goal of code review is multi-purpose: increase software maintainability, improve software quality, and encourage knowledge sharing.  By participating in code review you are both mentor and mentee, sometimes simultaneously.
+- Remember that the goal of code review is multi-purpose: increase software maintainability, improve software quality, and encourage knowledge sharing.  By participating in code review you are both mentor and mentee, sometimes simultaneously.
 
-If feedback is split amongst several peers or only a single peer has offered review then the author gets final say (and responsibility).
+- If feedback is split amongst several peers or only a single peer has offered review then the author gets final say (and responsibility).
 
 - Are you able to understand the change as it is written?  If not, leave feedback professionally asking for clarification.  If you think another developer would have the same trouble perhaps a change to the code is necessary or maybe a comment is needed.
 

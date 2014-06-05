@@ -6,7 +6,8 @@ While GitHub's [Fork a Repo][] also addresses pull requests we cover them on the
 
 When working with your forked repo and pull requests the overall process can be visualized as a cycle:
 
+![workflow graph](https://github.com/genome/docs/raw/master/workflow.png)
+
 However, there are additional tools/conventions to help streamline the process.  Instead of having to manually configure the upstream remote and to manually fetch the upstream changes, as in [Fork a Repo][], you can follow our [[How do I fork a repository?]] tutorial.  In which case you will end up with a repo that automatically sets up remotes that pull from the upstream repo and push to your forked repo.
 
-![workflow graph](https://github.com/genome/docs/raw/master/workflow.png)
 [Fork a Repo]: https://help.github.com/articles/fork-a-repo

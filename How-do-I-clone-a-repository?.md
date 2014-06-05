@@ -1,4 +1,4 @@
-# **DRAFT - NOT FOR USE**
+**_Note: This is a draft, please provide feedback._**
 
 1. Go to the project on the [genome][] organization page.
 

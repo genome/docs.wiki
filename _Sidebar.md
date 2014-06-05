@@ -3,7 +3,8 @@
 [[Code Review Guidelines]]  
 [Open Pull Requests](https://github.com/organizations/genome/dashboard/pulls/public)  
 [[FAQ]]  
-[GitHub Help](https://help.github.com/)  
+[GitHub's Help](https://help.github.com/)  
+[Github's "Fork a Repo"](https://help.github.com/articles/fork-a-repo)
 
 **Top Questions**  
 [[How do I install 'hub'?]]  

@@ -4,7 +4,7 @@
 
 	![testing approved](https://github.com/genome/docs/raw/master/tested.png)
 
-1. Anyone can review the code in the [genome][] organization's repository, see the [[Code Review Guidelines]].
-1. The actual merge of the pull request will need to be done by someone with write access to the [genome][] organization's repository.  By convention we wait one business day to merge to give interested parties a chance to review.
+1. Anyone can provide review for pull requests in the [genome][] organization's repository.  People are encouraged to participate in code review regardless of relative skill levels.  To get a sense of what is expected during code review see the [[Code Review Guidelines]].
+1. Once approved, the actual merge of the pull request will need to be done by someone with write access to the [genome][] organization's repository; typically either the assignee of the pull request.  By convention we wait one business day to merge to give interested parties a chance to review.  
 
 [genome]: https://github.com/genome/

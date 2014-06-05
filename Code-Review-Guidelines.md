@@ -17,3 +17,11 @@ Remember that the goal of code review is multi-purpose: increase software mainta
 To make it very explicit when you are satisfied with the code you should leave a comment that says either '+1' or '+2':
 - '+1' means you are satisfied but you feel the code warrants another review by someone else.
 - '+2' means that you are satisfied and that you think the code can immediately be accepted.
+
+You can leave comments about the pull request...
+
+* at the bottom of the "Conversation" tab to comment about the pull request in full.
+
+* on a particular commit by going to the "Commits" tab of the pull request, and clicking on the commit message or commit hash.
+
+* on a particular line by going to the "Files changed" tab or one of the pull request's commits, and clicking on the blue discussion icon that appears to the left of a line of source code when the mouse is over it.

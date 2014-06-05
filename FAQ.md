@@ -1,3 +1,4 @@
+[[How do I install 'hub'?]]  
 [[How do I clone a repository?]]  
 [[How do I clone a repository if I have hub installed?]]  
 [[How do I make a pull request?]]  

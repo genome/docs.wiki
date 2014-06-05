@@ -1,5 +1,7 @@
 **_Note: This is a draft, please provide feedback._**
 
+1. Make sure you have `hub` installed; see [[How do I install 'hub'?]].
+
 1. Go to the project on the [genome][] organization page.
 
 1. Select a repository.  For example [gms-core][].

@@ -23,7 +23,7 @@
 		git config --replace-all remote.pushdefault $GITHUB_USERNAME
 		git config --replace-all push.default current
 
-This sets up your clone so you pull changes from [genome][] but will be push to your fork.  You'll use a _pull request_ to complete the circle.
+This sets up your clone so you pull changes from [genome][] but will be push to your fork which basically means you can `git pull` and `git push` like you're probably used to.  When you are ready to have your changes merged into the upstream (origin) repo you will make a _pull request_.
 
 [genome]: https://github.com/genome/
 [gms-core]: https://github.com/genome/gms-core

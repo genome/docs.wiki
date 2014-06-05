@@ -1,6 +1,6 @@
 [[How do I install 'hub'?]]  
-[[How do I clone a repository?]]  
-[[How do I clone a repository if I have hub installed?]]  
+[[How do I fork a repository?]]  
+[[How do I fork a repository without 'hub'?]]  
 [[How do I make a pull request?]]  
 [[How do I review a pull request?]]  
 [[Why Code Review?]]  

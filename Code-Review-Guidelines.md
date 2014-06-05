@@ -1,4 +1,4 @@
-# **DRAFT - NOT FOR USE**
+# **DRAFT**
 
 Remember that the goal of code review is multi-purpose: increase software maintainability, improve software quality, and encourage knowledge dissemination.
 

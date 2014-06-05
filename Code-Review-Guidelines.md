@@ -14,14 +14,25 @@ Remember that the goal of code review is multi-purpose: increase software mainta
 
 1. Review other peoples code even if you don't feel qualified.  Chances are you will either end up having something to contribute or you will learn something.  You can always recommend that another person review the code if you only feel confident reviewing a portion of it.
 
+You can leave comments on four different levels:
+
+- Comments on the pull request itself.
+
+    Add this type of comment at the bottom of the "Conversation" tab of the pull request.
+
+- Comments on a specific line of the _Files changed_ of a pull request.
+
+    As described on GitHub's [Adding commit comments](https://help.github.com/articles/adding-commit-comments) tutorial, from the _Files changed_ tab, hover over the line of code where you'd like to add a comment, and click the blue comment icon.
+
+- Comments on a specific commit within the pull request.
+
+    Go to the "Commits" tab of the pull request and click on a commit message or commit hash.  Add this type of comment at the bottom of the commit page.
+
+- Comments on a specific line of a specific commit.
+
+    Like adding a comment on a specific commit but hover over the line of code where you'd like to add a comment, and click the blue comment icon.
+
+
 To make it very explicit when you are satisfied with the code you should leave a comment that says either '+1' or '+2':
 - '+1' means you are satisfied but you feel the code warrants another review by someone else.
 - '+2' means that you are satisfied and that you think the code can immediately be accepted.
-
-You can leave comments about the pull request...
-
-* at the bottom of the "Conversation" tab to comment about the pull request in full.
-
-* on a particular commit by going to the "Commits" tab of the pull request, and clicking on the commit message or commit hash.
-
-* on a particular line by going to the "Files changed" tab or one of the pull request's commits, and clicking on the blue discussion icon that appears to the left of a line of source code when the mouse is over it.

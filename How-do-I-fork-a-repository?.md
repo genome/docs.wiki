@@ -1,5 +1,3 @@
-**_Note: This is a draft, please provide feedback._**
-
 1. Make sure you have installed `hub`; see [[How do I install 'hub'?]].
 
 1. Go to the project on the [genome][] organization page.

@@ -2,12 +2,11 @@
 
 Initially you can simply follow GitHub's [Fork a Repo][] tutorial.  It goes through the full lifecycle of a forked repo which is what you'll using as a staging area for your contributions.
 
-[Fork a Repo]: https://help.github.com/articles/fork-a-repo
-
-However, there are additional tools/conventions to help streamline the process.  If you follow our [[How do I fork a repository?]] then you will end up with a repo that is setup to work well with both the upstream repo as well as your forked repo.
-
 While GitHub's [Fork a Repo][] also addresses pull requests we cover them on the [[FAQ]] page. 
 
 When working with your forked repo and pull requests the overall process can be visualized as a cycle:
 
+However, there are additional tools/conventions to help streamline the process.  Instead of having to manually configure the upstream remote and to manually fetch the upstream changes, as in [Fork a Repo][], you can follow our [[How do I fork a repository?]] tutorial.  In which case you will end up with a repo that automatically sets up remotes that pull from the upstream repo and push to your forked repo.
+
 ![workflow graph](https://github.com/genome/docs/raw/master/workflow.png)
+[Fork a Repo]: https://help.github.com/articles/fork-a-repo

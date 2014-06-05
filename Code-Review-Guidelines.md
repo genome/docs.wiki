@@ -34,6 +34,8 @@ You can leave comments on four different levels:
 
     Like adding a comment on a specific commit but hover over the line of code where you'd like to add a comment, and click the blue comment icon.
 
+Below is a screenshot with example of each.  Notice how the context/headers for each type vary slightly.  Commit hashes, filenames, and line numbers are hyperlinks as well.
+
 ![comments examples](https://github.com/genome/docs/raw/master/comments.png)
 
 To make it very explicit when you are satisfied with the code you should leave a comment that says either '+1' or '+2':

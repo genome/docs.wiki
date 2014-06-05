@@ -11,3 +11,5 @@ Remember that the goal of code review is multi-purpose: increase software mainta
 1. Keep in mind your personal preferences and don't impose them on others.  At some point we can create an automated test to ensure consistent style across the team.  Until then local consistency is all that should be evaluated, e.g. tabs *or* spaces is fine but tabs *and* spaces is not.
 
 1. Review other peoples code even if you don't feel qualified.  Chances are you will either end up having something to contribute or you will learn something.  You can always recommend that another person review the code if you only feel confident reviewing a portion of it.
+
+To make it very explicit when you are satisfied with the code you should leave a comment that says either '+1' or '+2'.  '+1' means you are satisfied but you feel the code warrants another review by someone else.  '+2' means that you are satisfied and that you think the code can immediately be accepted.

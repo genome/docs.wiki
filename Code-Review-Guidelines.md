@@ -34,6 +34,8 @@ You can leave comments on four different levels:
 
     Like adding a comment on a specific commit but hover over the line of code where you'd like to add a comment, and click the blue comment icon.
 
+![comments examples](https://github.com/genome/docs/raw/master/comments.png)
+
 To make it very explicit when you are satisfied with the code you should leave a comment that says either '+1' or '+2':
 - '+1' means you are satisfied but you feel the code warrants another review by someone else.
 - '+2' means that you are satisfied and that you think the code can immediately be accepted.

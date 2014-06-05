@@ -1,4 +1,4 @@
-# **DRAFT - NOT FOR USE**
+**_Note: This is a draft, please provide feedback._**
 
 You should read GitHub's [Using Pull Requests][] page for more detail but the general process but you can initiate a pull request by doing the following.
 

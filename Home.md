@@ -1,6 +1,6 @@
 **_Note: This is a draft, please provide feedback._**
 
-If you are going to make infrequent contributions you can simply follow their [Fork a Repo][] tutorial.  It goes through the full lifecycle of a forked repo.  If you choose not to delete your fork after completing your _pull request_ then you will also need to learn how to manage your forked repo to get updates from the _upstream_ repo.
+If you are going to make infrequent contributions you can simply follow GitHub's [Fork a Repo][] tutorial.  It goes through the full lifecycle of a forked repo.  If you choose not to delete your fork after completing your _pull request_ then you will also need to learn how to manage your forked repo to get updates from the _upstream_ repo.
 
 [Fork a Repo]: https://help.github.com/articles/fork-a-repo
 

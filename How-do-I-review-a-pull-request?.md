@@ -1,4 +1,4 @@
-# **DRAFT - NOT FOR USE**
+**_Note: This is a draft, please provide feedback._**
 
 1. You should probably wait until the pull request has been automatically tested before starting code review.  When the code has been tested, either by Jenkins or Travis, they will update the pull request.
 

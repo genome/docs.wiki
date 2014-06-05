@@ -2,7 +2,9 @@
 
 Remember that the goal of code review is multi-purpose: increase software maintainability, improve software quality, and encourage knowledge sharing.  By participating in code review you are both mentor and mentee, sometimes simultaneously.
 
-1. If feedback is split amongst several peers or only a single peer has offered review then the author gets final say (and responsibility).
+If feedback is split amongst several peers or only a single peer has offered review then the author gets final say (and responsibility).
+
+What to think about:
 
 1. Are you able to understand the change as it is written?  If not, leave feedback professionally asking for clarification.  If you think another developer would have the same trouble perhaps a change to the code is necessary or maybe a comment is needed.
 
@@ -31,7 +33,6 @@ You can leave comments on four different levels:
 - Comments on a specific line of a specific commit.
 
     Like adding a comment on a specific commit but hover over the line of code where you'd like to add a comment, and click the blue comment icon.
-
 
 To make it very explicit when you are satisfied with the code you should leave a comment that says either '+1' or '+2':
 - '+1' means you are satisfied but you feel the code warrants another review by someone else.

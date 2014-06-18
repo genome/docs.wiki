@@ -14,7 +14,7 @@
 
 1. Change to the cloned directory.  For example, `cd gms-core`.
 
-1. Setup a remote pointing to your forked repository.  For example:
+1. Setup a remote in your repository pointing to your forked repository on GitHub.  For example:
 
 		GITHUB_USERNAME=nnutter
 		hub fork

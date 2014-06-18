@@ -13,7 +13,7 @@ You should read GitHub's [Using Pull Requests][] page for more detail but the ge
 
 1. Click _Create Pull Request_ and an issue will be created for the pull request.  See [[How do I review a pull request?]] for next steps.
 
-Related FAQ:
+Relevant FAQs:
 
 - [[How do I know my pull request will be reviewed?]]
 - [[How do I review a pull request?]]

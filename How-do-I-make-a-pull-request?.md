@@ -15,7 +15,7 @@ You should read GitHub's [Using Pull Requests][] page for more detail but the ge
 
 Relevant FAQs:
 
-- [[How do I know my pull request will be reviewed?]]
+- [[How do I know my pull request will be (or has been) reviewed?]]
 - [[How do I review a pull request?]]
 
 [genome]: https://github.com/genome/

@@ -13,7 +13,7 @@ You should read GitHub's [Using Pull Requests][] page for more detail but the ge
 
 1. Click _Create Pull Request_ and an issue will be created for the pull request.  See [[How do I review a pull request?]] for next steps.
 
-The creation of the pull request will send a notification to watchers of that repo so they know there's something that needs review.  If you push additional commits after making your pull request you should add a comment on the pull request so that a notification is sent.
+Related FAQ: [[How do I know my pull request will be reviewed?]]
 
 [genome]: https://github.com/genome/
 [Using Pull Requests]: https://help.github.com/articles/using-pull-requests

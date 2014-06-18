@@ -11,4 +11,4 @@
 [[How do I fork a repository?]]  
 [[How do I make a pull request?]]  
 [[How do I review a pull request?]]  
-[[How do I know my pull request will be reviewed?]]  
+[[How do I know my pull request will be (or has been) reviewed?]]  

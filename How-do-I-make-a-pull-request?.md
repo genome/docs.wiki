@@ -13,7 +13,10 @@ You should read GitHub's [Using Pull Requests][] page for more detail but the ge
 
 1. Click _Create Pull Request_ and an issue will be created for the pull request.  See [[How do I review a pull request?]] for next steps.
 
-Related FAQ: [[How do I know my pull request will be reviewed?]]
+Related FAQ:
+
+- [[How do I know my pull request will be reviewed?]]
+- [[How do I review a pull request?]]
 
 [genome]: https://github.com/genome/
 [Using Pull Requests]: https://help.github.com/articles/using-pull-requests

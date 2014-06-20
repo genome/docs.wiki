@@ -27,7 +27,7 @@
     - '+1' means you are satisfied but you feel the code warrants another review by someone else.
     - '+2' means that you are satisfied and that you think the code can immediately be accepted.
 
-1. Once approved, the actual merge of the pull request will need to be done by someone with write access to the [genome][] organization's repository; typically either the assignee of the pull request.  By convention we wait one business day to merge to give interested parties a chance to review.
+1. Once approved, the actual merge of the pull request will need to be done by someone with write access to the [genome][] organization's repository; typically by the assignee of the pull request.  By convention we wait one business day to merge to give interested parties a chance to review.
 
 _Note: The numbering is messed up, presumably, because of a glitch with the Markdown parser.  At some point it can be fixed manually._
 

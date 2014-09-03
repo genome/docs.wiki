@@ -1,0 +1,1 @@
+You should read [Wikipedia's](https://en.wikipedia.org/wiki/Code_review) short introduction to the topic.  Our goal is to include peer review in the process of writing software for the same reason you would get your peers to review an essay or a paper; it helps improve your skill, your peers' skill, and the quality of what you wrote.

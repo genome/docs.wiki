@@ -2,7 +2,7 @@
 
 1. Go to the project on the [genome][] organization page.
 
-1. Select a repository.  For example [gms-core][].
+1. Select a repository.  For example [genome/genome][].
 
 1. Clone the repository in the [genome][] organization using its clone URL.
 
@@ -10,9 +10,9 @@
 	
 	For example:
 	
-		git clone https://github.com/genome/gms-core.git
+		git clone https://github.com/genome/genome.git
 
-1. Change to the cloned directory.  For example, `cd gms-core`.
+1. Change to the cloned directory.  For example, `cd genome`.
 
 1. Setup a remote in your repository pointing to your forked repository on GitHub.  For example:
 
@@ -25,4 +25,4 @@
 This sets up your clone so you pull changes from [genome][] but will be push to your fork which basically means you can `git pull` and `git push` like you're probably used to.  When you are ready to have your changes merged into the upstream (origin) repo you will make a _pull request_.
 
 [genome]: https://github.com/genome/
-[gms-core]: https://github.com/genome/gms-core
+[genome/genome]: https://github.com/genome/genome

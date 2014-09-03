@@ -1,6 +1,6 @@
 Initially you can read [GitHub's Fork a Repo][] tutorial.  It goes through the full lifecycle of a forked repo which is what you will be using as a staging area for your contributions.
 
-While [GitHub's Fork a Repo][] addresses pull requests we also cover them on our [[FAQ]]. 
+While [GitHub's Fork a Repo][] addresses pull requests we also cover them on our [[How do I...]]. 
 
 When working with your forked repo and pull requests the overall process can be visualized as a cycle:
 

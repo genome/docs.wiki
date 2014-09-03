@@ -2,7 +2,7 @@
 [[Home]]  
 [[Code Review Guidelines]]  
 [Open Pull Requests](https://github.com/organizations/genome/dashboard/pulls/public)  
-[[FAQ]]  
+[[How do I...]]  
 [Github's "Fork a Repo"](https://help.github.com/articles/fork-a-repo)  
 [GitHub's Help](https://help.github.com/)  
 

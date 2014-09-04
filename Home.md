@@ -4,10 +4,11 @@ With GitHub pull requests each developer will be forking from the [genome][org] 
 
 Here are task oriented pages, roughly in the order you'll need them:
 
-1. [[How do I install 'hub'?]]  
-1. [[How do I fork a repository?]]  
-1. [[How do I make a pull request?]]  
-1. [[How do I review a pull request?]]  
-1. [[How do I know my pull request will be (or has been) reviewed?]]  
+1. [[How do I install 'hub'?]]
+1. [[How do I fork a repository?]]
+1. [[How do I make a pull request?]]
+1. [[How do I review a pull request?]]
+1. [[How do I know my pull request will be (or has been) reviewed?]]
+1. [[How do I `git checkout` a pull request?]]
 
 [org]: https://github.com/genome

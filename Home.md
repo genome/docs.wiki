@@ -1,4 +1,4 @@
-With GitHub pull requests each developer will be forking from the [genome][org] organization in order to develop their changes.  In order to keep your fork up-to-date you'll need to work with both the repo in the [genome][org] organization as well as your forked repo; the overall process can be visualized as a cycle:
+With GitHub pull requests each developer will be forking from the [genome][org] organization in order to develop their changes.  In order to keep your fork up-to-date you'll need to work with both the repo in the [genome][org] organization as well as your forked repo; the overall process can be visualized as a cycle (here `nnutter` is an example GitHub username):
 
 ![workflow graph](https://github.com/genome/docs/raw/master/workflow.png)
 

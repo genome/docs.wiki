@@ -22,6 +22,8 @@
 		git config --replace-all remote.pushdefault $FORK_REMOTE
 		git config --replace-all push.default current
 		git fetch $FORK_REMOTE
+	
+	_Note: The value of `FORK_REMOTE` is your GitHub username because that is what `hub` uses._
 
 This sets up your clone so you pull changes from [genome][] but will be push to your fork which basically means you can `git pull` and `git push` like you're probably used to.  When you are ready to have your changes merged into the upstream (origin) repo you will make a _pull request_.
 

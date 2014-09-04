@@ -15,7 +15,7 @@ git fetch origin +refs/pull/*/merge:refs/remotes/origin/pr/*/merge
 For which you can then checkout the pull request by doing,
 
 ```
-PR=1
+# replace $PR with the pull request number
 git checkout origin/pr/$PR/merge
 ```
 

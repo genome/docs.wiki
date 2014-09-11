@@ -1,5 +1,7 @@
 1. Make sure you have installed `hub` ([[How do I install 'hub'?]]).
 
+1. If you have an existing clone of a the [genome][] repo you can skip to Step 6. 
+
 1. Go to the project on the [genome][] organization page.
 
 1. Select a repository.  For example [genome/genome][].

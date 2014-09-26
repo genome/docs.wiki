@@ -23,7 +23,7 @@
 		hub fork
 		git config --replace-all remote.pushdefault $FORK_REMOTE
 		git config --replace-all push.default current
-		git fetch $FORK_REMOTE
+		git fetch --all
 	
 	_Note: The value of `FORK_REMOTE` is your GitHub username because that is what `hub` uses._
 

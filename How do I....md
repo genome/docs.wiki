@@ -4,4 +4,5 @@
 [[How do I make a pull request?]]  
 [[How do I review a pull request?]]  
 [[How do I know my pull request will be (or has been) reviewed?]]  
+[[How do I fix my pull request if it cannot be automatically merged?]]  
 [[Why Code Review?]]  

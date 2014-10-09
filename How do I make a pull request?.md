@@ -13,6 +13,8 @@ You can use `hub pull-request` to create a pull request from the command line or
 
 1. Click _Create Pull Request_ and an issue will be created for the pull request.  See [[How do I review a pull request?]] for next steps.
 
+Note that we will close pull requests that have been inactive for two weeks so that they don't cause noise on the [dashboard][].  You can always re-open the pull request once either party is able to participate in it again.
+
 Related Links:
 
 - [[How do I know my pull request will be (or has been) reviewed?]]
@@ -21,3 +23,4 @@ Related Links:
 
 [genome]: https://github.com/genome/
 [Using Pull Requests]: https://help.github.com/articles/using-pull-requests
+[dashboard]: https://github.com/pulls?q=is%3Aopen+is%3Apr+user%3Agenome+sort%3Aupdated-desc

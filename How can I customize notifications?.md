@@ -1,5 +1,11 @@
 Notifications from GitHub can be overwhelming with the default configuration.  Here is some info to understand why you may be receiving notification and how you can customize your settings to your liking.
 
+### Pull Request Dashboard
+
+GitHub provides a dashboard interface for _Issues_ and _Pull Requests_ that is based on a [search filter][].  Here's an [example](https://github.com/pulls?q=is%3Aopen+is%3Apr+user%3Agenome+sort%3Aupdated-desc) to show open `genome` organization pull requests.
+
+[search filter]: https://help.github.com/articles/using-search-to-filter-issues-and-pull-requests/
+
 ### Watching Repositories
 
 If you go to the [Watching](https://github.com/watching) tab you can do two things.  One is you can review the list of all repositories you are currently watching.  The second is you could toggle the _Automatically watch_ option.

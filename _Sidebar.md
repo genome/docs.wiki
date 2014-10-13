@@ -1,7 +1,6 @@
 **Navigation**  
 [[Home]]  
 [[Code Review Guidelines]]  
-[Open Pull Requests](https://github.com/pulls?q=is%3Aopen+is%3Apr+user%3Agenome+sort%3Aupdated-desc)  
 [[How do I...]]  
 [Github's "Fork a Repo"](https://help.github.com/articles/fork-a-repo)  
 [GitHub's Help](https://help.github.com/)  

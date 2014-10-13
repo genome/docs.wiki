@@ -6,4 +6,5 @@
 [[How do I know my pull request will be (or has been) reviewed?]]  
 [[How do I fix my pull request if it cannot be automatically merged?]]  
 [[How do I cleanup my feature branch once it has been merged?]]  
+[[How can I customize notifications?]]  
 [[Why Code Review?]]  

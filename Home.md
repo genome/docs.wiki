@@ -12,5 +12,6 @@ Here are task oriented pages, roughly in the order you'll need them:
 1. [[How do I fix my pull request if it cannot be automatically merged?]]
 1. [[How do I `git checkout` a pull request?]]
 1. [[How do I cleanup my feature branch once it has been merged?]]
+1. [[How can I customize notifications?]]
 
 [org]: https://github.com/genome

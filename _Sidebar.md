@@ -15,3 +15,4 @@
 [[How do I fix my pull request if it cannot be automatically merged?]]  
 [[How do I `git checkout` a pull request?]]  
 [[How do I cleanup my feature branch once it has been merged?]]  
+[[How can I customize notifications?]]  

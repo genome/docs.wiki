@@ -4,11 +4,13 @@
 * Use the Perl standard for curly brace placement:
   * Many of us used a different standard before we came here too, but please use this one.
   * It avoids adding unnecessary vertical space to the code, and consistency is good.
-```
-if ($condition) {
-    # code here
-}
-```
+
+    ```
+    if ($condition) {
+        # code here
+    }
+    ```
+
 * One line of code should do only one thing, this makes it easier to debug and to read.
 * White space is nice for grouping blocks of code
   * ...but too much space just means less code will be on the page at once, and makes code harder to read.

@@ -1,6 +1,5 @@
 # Indentation and Formatting
 * Use a 4-space indent, no tabs, and no mixed-tabs-and-spaces (no emacs default).
-* Pretend you're writing Python even if you're not (indent).
 * Use the Perl standard for curly brace placement:
   * Many of us used a different standard before we came here too, but please use this one.
   * It avoids adding unnecessary vertical space to the code, and consistency is good.

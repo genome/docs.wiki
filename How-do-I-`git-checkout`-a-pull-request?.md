@@ -22,6 +22,6 @@ git checkout origin/pr/$PR
 If you want to automatically fetch pull requests you can add it to your repo's config,
 
 ```
-git config --add remote.origin.fetch +refs/pull/*/merge:refs/remotes/origin/pr/*
+git config --add remote.origin.fetch +refs/pull/*/merge:refs/remotes/origin/pr/*/merge
 git fetch
 ```

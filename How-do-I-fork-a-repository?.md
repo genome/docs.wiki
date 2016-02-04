@@ -26,7 +26,7 @@
 		git fetch --all
 	
 	_Note: The value of `FORK_REMOTE` is your GitHub username because that is what `hub` uses._
-        _Note: 2 factor auth can cause an issue with using hub here [2 factor and hub](https://github.com/github/hub/issues/680)
+        _Note: 2 factor auth can cause an issue with using hub here [2 factor and hub](https://github.com/github/hub/issues/680)_
 
 This sets up your clone so you pull changes from [genome][] but will be push to your fork which basically means you can `git pull` and `git push` like you're probably used to.  When you are ready to have your changes merged into the upstream (origin) repo you will make a _pull request_.
 
